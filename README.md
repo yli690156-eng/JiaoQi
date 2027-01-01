@@ -1,5 +1,7 @@
 # 交齐 JiaoQi
 
+[在线试用 · 无需下载，使用虚构材料](https://yli690156-eng.github.io/JiaoQi/)
+
 交作业前，把报告和演示文稿放进同一张清单。缺件或文件重名时会提示，核对后再打包成 ZIP。
 
 Windows x64 免费测试版 · v0.1.3 · .NET Framework 4.8
