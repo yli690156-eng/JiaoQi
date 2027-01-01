@@ -1,16 +1,16 @@
 # 交齐 JiaoQi
 
-把不同窗口的文件拖进来，再一起拖到目标文件夹。交作业时还能检查漏件、重名并打包 ZIP。
+交作业前，把报告和演示文稿放进同一张清单。缺件或文件重名时会提示，核对后再打包成 ZIP。
 
-Windows x64 免费测试版 · v0.1.2 · .NET Framework 4.8
+Windows x64 免费测试版 · v0.1.3 · .NET Framework 4.8
 
-**[下载 Windows x64 测试版（约 203 KB）](https://github.com/yli690156-eng/JiaoQi/releases/download/v0.1.2/JiaoQi-0.1.2-Windows-x64.zip)** · [反馈问题](https://github.com/yli690156-eng/JiaoQi/issues/new) · [English](README_EN.md)
+**[下载 Windows x64 测试版（约 204 KiB）](https://github.com/yli690156-eng/JiaoQi/releases/download/v0.1.3/JiaoQi-0.1.3-Windows-x64.zip)** · [反馈问题](https://github.com/yli690156-eng/JiaoQi/issues/new) · [English](README_EN.md)
 
-请选带 Windows-x64 的 ZIP，解压后运行 JiaoQi.exe。GitHub 自动生成的 Source code 只含本仓库的文档和截图。程序源码未公开。
+请选带 Windows-x64 的 ZIP，解压后运行 JiaoQi.exe。GitHub 自动生成的 Source code 只含本仓库的文档、演示网页和截图。程序源码未公开。
 
 <img src="images/JiaoQi.png" width="430" alt="交齐使用三份虚构材料检查报告与演示文稿">
 
-## 文件中转
+## 文件中转（跨应用拖放及 Esc 取消仍待实测）
 
 - 从资源管理器把本地文件拖进交齐。可点右上角图钉让窗口置顶。
 - 按住清单里的文件名或图标拖到另一个文件夹，复制单个文件。
