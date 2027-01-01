@@ -8,6 +8,8 @@ Windows x64 免费测试版 · v0.1.3 · .NET Framework 4.8
 
 **[下载 Windows x64 测试版（约 204 KiB）](https://github.com/yli690156-eng/JiaoQi/releases/download/v0.1.3/JiaoQi-0.1.3-Windows-x64.zip)** · [反馈问题](https://github.com/yli690156-eng/JiaoQi/issues/new) · [English](README_EN.md)
 
+创作者主页 · [下饭工具实验室 · 爱发电主页](https://afdian.com/a/XiafanTools)
+
 请选带 Windows-x64 的 ZIP，解压后运行 JiaoQi.exe。GitHub 自动生成的 Source code 只含本仓库的文档、演示网页和截图。程序源码未公开。
 
 <img src="images/JiaoQi.png" width="430" alt="交齐使用三份虚构材料检查报告与演示文稿">

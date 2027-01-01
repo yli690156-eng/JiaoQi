@@ -4,6 +4,8 @@
 
 [Download the free x64 beta](https://github.com/yli690156-eng/JiaoQi/releases/download/v0.1.3/JiaoQi-0.1.3-Windows-x64.zip) · [中文](README.md)
 
+Creator page · [Xiafan Tools Lab on Afdian](https://afdian.com/a/XiafanTools)
+
 Collect local files from multiple folders, then drag them out together or create a ZIP. The Chinese-language interface also checks for missing report, slide and code files.
 
 Extract the archive to a writable folder and start JiaoQi.exe. Drag a filename to copy one file or drag 拖出全部 to copy all pages. Receiving apps control drop support. Dragging out is independent of the checklist.
